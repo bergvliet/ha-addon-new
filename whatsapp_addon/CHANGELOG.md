@@ -1,3 +1,7 @@
+## 1.5.2
+
+- Updated Baileys include lid an jid
+
 ## 1.5.1
 
 - Updated Baileys to V6.7.18
